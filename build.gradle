@@ -1,0 +1,4 @@
+// Top-level build.gradle — Java only, no Kotlin plugin needed
+plugins {
+    id 'com.android.application' version '8.2.2' apply false
+}

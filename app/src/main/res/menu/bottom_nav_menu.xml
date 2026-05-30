@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/homeFragment"
+        android:icon="@drawable/ic_home"
+        android:title="Home" />
+    <item
+        android:id="@+id/subjectsFragment"
+        android:icon="@drawable/ic_subjects"
+        android:title="Subjects" />
+    <item
+        android:id="@+id/pomodoroFragment"
+        android:icon="@drawable/ic_timer"
+        android:title="Focus" />
+    <item
+        android:id="@+id/notesFragment"
+        android:icon="@drawable/ic_note"
+        android:title="Notes" />
+    <item
+        android:id="@+id/timetableFragment"
+        android:icon="@drawable/ic_calendar"
+        android:title="Planner" />
+</menu>

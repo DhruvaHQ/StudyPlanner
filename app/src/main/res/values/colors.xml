@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand -->
+    <color name="primary">#6750A4</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="primary_container">#EADDFF</color>
+    <color name="on_primary_container">#21005D</color>
+    <color name="secondary">#625B71</color>
+    <color name="on_secondary">#FFFFFF</color>
+    <color name="secondary_container">#E8DEF8</color>
+    <color name="tertiary">#7D5260</color>
+    <color name="surface">#FFFBFE</color>
+    <color name="surface_variant">#E7E0EC</color>
+    <color name="on_surface">#1C1B1F</color>
+    <color name="on_surface_variant">#49454F</color>
+    <color name="outline">#79747E</color>
+    <color name="background">#FFFBFE</color>
+
+    <!-- Subject palette -->
+    <color name="subject_coral">#FF6B6B</color>
+    <color name="subject_orange">#FF8C42</color>
+    <color name="subject_gold">#FFD166</color>
+    <color name="subject_green">#06D6A0</color>
+    <color name="subject_teal">#00B4D8</color>
+    <color name="subject_blue">#4361EE</color>
+    <color name="subject_purple">#A855F7</color>
+    <color name="subject_pink">#F472B6</color>
+</resources>

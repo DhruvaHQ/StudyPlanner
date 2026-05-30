@@ -1,0 +1,78 @@
+<resources>
+    <string name="app_name">StudyPlanner</string>
+
+    <!-- Nav labels -->
+    <string name="nav_home">Home</string>
+    <string name="nav_subjects">Subjects</string>
+    <string name="nav_schedule">Schedule</string>
+    <string name="nav_tasks">Tasks</string>
+    <string name="nav_timetable">Planner</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Timetable planner -->
+    <string name="timetable_title">Exam Timetable Planner</string>
+    <string name="timetable_upload">Upload Timetable</string>
+    <string name="timetable_empty">No timetable yet.\n\nTap + to upload your exam timetable CSV.</string>
+    <string name="timetable_clear_all">Clear All</string>
+    <string name="plan_generated">%1$d study sessions generated!</string>
+
+    <!-- Home -->
+    <string name="good_morning">Good morning</string>
+    <string name="good_afternoon">Good afternoon</string>
+    <string name="good_evening">Good evening</string>
+    <string name="today_schedule">Today\'s Schedule</string>
+    <string name="no_sessions_today">No sessions planned today.\nTap + to add one!</string>
+    <string name="weekly_progress">Weekly Progress</string>
+    <string name="upcoming_tasks">Upcoming Tasks</string>
+    <string name="no_tasks">No tasks yet. You\'re all caught up!</string>
+    <string name="hours_studied">hrs studied</string>
+
+    <!-- Subjects -->
+    <string name="add_subject">Add Subject</string>
+    <string name="edit_subject">Edit subject</string>
+    <string name="subject_name">Subject name</string>
+    <string name="choose_color">Choose color</string>
+    <string name="choose_emoji">Emoji</string>
+    <string name="no_subjects">No subjects yet.\nTap + to add your first subject!</string>
+    <string name="delete">Delete</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+
+    <!-- Schedule -->
+    <string name="add_session">Add Session</string>
+    <string name="edit_session">Edit Session</string>
+    <string name="session_title">Session title</string>
+    <string name="select_subject">Select subject</string>
+    <string name="select_date">Select date</string>
+    <string name="start_time">Start time</string>
+    <string name="duration_minutes">Duration (minutes)</string>
+    <string name="enable_reminder">Enable reminder</string>
+    <string name="no_sessions">No sessions for this day.</string>
+    <string name="min">min</string>
+
+    <!-- Tasks -->
+    <string name="add_task">Add Task</string>
+    <string name="task_title">Task title</string>
+    <string name="due_date_optional">Due date (optional)</string>
+    <string name="priority">Priority</string>
+    <string name="no_tasks_for_subject">No tasks for this subject.</string>
+    <string name="all_subjects">All Subjects</string>
+    <string name="tasks_done">%1$d / %2$d done</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="dark_mode">Dark Mode</string>
+    <string name="dark_mode_desc">Switch between light and dark theme</string>
+    <string name="notifications">Notifications</string>
+    <string name="notifications_desc">Enable session reminders</string>
+    <string name="reminder_lead_time">Reminder lead time</string>
+    <string name="minutes_before">minutes before</string>
+    <string name="about">About</string>
+    <string name="version">Version 1.0</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_name">Session Reminders</string>
+    <string name="notif_channel_desc">Reminders for upcoming study sessions</string>
+    <string name="notif_title">Study session starting soon</string>
+    <string name="notif_text">%1$s starts in %2$d minutes</string>
+</resources>

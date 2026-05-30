@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/homeFragment">
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.studyplanner.ui.home.HomeFragment"
+        android:label="Home" />
+
+    <fragment
+        android:id="@+id/subjectsFragment"
+        android:name="com.studyplanner.ui.subjects.SubjectsFragment"
+        android:label="Subjects" />
+
+    <fragment
+        android:id="@+id/scheduleFragment"
+        android:name="com.studyplanner.ui.schedule.ScheduleFragment"
+        android:label="Schedule" />
+
+    <fragment
+        android:id="@+id/tasksFragment"
+        android:name="com.studyplanner.ui.tasks.TasksFragment"
+        android:label="Tasks" />
+
+    <fragment
+        android:id="@+id/notesFragment"
+        android:name="com.studyplanner.ui.notes.NotesFragment"
+        android:label="Notes" />
+
+    <fragment
+        android:id="@+id/pomodoroFragment"
+        android:name="com.studyplanner.ui.pomodoro.PomodoroFragment"
+        android:label="Pomodoro" />
+
+    <fragment
+        android:id="@+id/timetableFragment"
+        android:name="com.studyplanner.ui.timetable.TimetableFragment"
+        android:label="Planner" />
+
+    <fragment
+        android:id="@+id/settingsFragment"
+        android:name="com.studyplanner.ui.settings.SettingsFragment"
+        android:label="Settings" />
+
+</navigation>
